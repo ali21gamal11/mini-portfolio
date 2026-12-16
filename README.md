@@ -2,6 +2,8 @@
 
 Personal portfolio of Ali Gamal, Full Stack Developer based in Giza, Egypt.
 
+Live: https://mini-portfolio-lac.vercel.app
+
 A single static page: hand-written HTML, CSS and a small amount of vanilla JavaScript. No frameworks, no build step.
 
 ## Files
