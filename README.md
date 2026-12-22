@@ -10,7 +10,7 @@ A single static page: hand-written HTML, CSS and a small amount of vanilla JavaS
 
 - `index.html` — page structure, styles and scripts
 - `assets/archivo-latin.woff2` — self-hosted Archivo variable font
-- `Ali-Gamal-CV.pdf` — downloadable CV
+- `Ali Gamal CV.pdf` — downloadable CV
 
 ## Local preview
 
